@@ -1,3 +1,4 @@
+
 /* detail_related.sql   DETAIL PAGE: the table under the item      (Part 4, Step 8 of the guide)
    Returns many rows that belong to the item on the detail page, shown as
    a table. Its heading is DETAIL_RELATED_TITLE in settings.py.
@@ -6,3 +7,12 @@
    The library version: projects/library_example/queries/detail_related.sql
    Write your SQL below this comment. */
 
+-- Display the maintenance history for the selected server.
+SELECT
+    maintenance_date AS "Maintenance Date",
+    maintenance_type AS "Maintenance Type",
+    technician AS "Technician",
+    description AS "Description"
+FROM maintenance_records
+WHERE server_id = :id
+ORDER BY maintenance_date DESC;

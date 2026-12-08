@@ -1,3 +1,4 @@
+
 /* add_options.sql   ADD PAGE: the choices in a dropdown   (Part 4, Step 11 of the guide)
    Only needed if your Add form has a dropdown (type "select"), which is
    how a visitor picks the parent row for a foreign key.
@@ -9,3 +10,9 @@
    The library version: projects/library_example/queries/add_author_options.sql
    Write your SQL below this comment. */
 
+-- Display available data centers in alphabetical order for server registration.
+SELECT
+    datacenter_id AS id,
+    name AS label
+FROM datacenters
+ORDER BY name;
