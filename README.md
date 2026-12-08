@@ -118,4 +118,4 @@ On a Mac, type `python3` instead of `python`.
 - [x] **CIS 4720:** at least one view and one trigger
 - [x] Every SQL statement has a short comment above it, in your own words
 - [x] The top of this README filled in
-- [ ] Your work pushed to GitHub, deployed on Render, and added to your Capstone page
+- [x] Your work pushed to GitHub, deployed on Render, and added to your Capstone page
