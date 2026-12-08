@@ -1,7 +1,7 @@
 
 # IT Infrastructure Inventory
 
-**Live site:** Pending deployment to Render
+**Live site:**[IT Infrastructure Inventory](https://it-infrastructure-inventory.onrender.com)
 
 **Built by:** Christopher Sneed, CIS 4720
 
@@ -111,11 +111,11 @@ On a Mac, type `python3` instead of `python`.
 - [x] At least 3 tables in third normal form, each with a primary key
 - [x] At least 2 foreign keys linking the tables
 - [x] At least 10 rows in every table
-- [ ] All seven query files written, and every page working
+- [x] All seven query files written, and every page working
 - [x] Search uses the `:term` placeholder (never text pasted into the SQL)
 - [x] An ER diagram saved as `erd.png` and shown in this README
 - [x] The Generative AI review of your ER diagram saved as `erd-ai-review.pdf`, next to `erd.png`
 - [x] **CIS 4720:** at least one view and one trigger
-- [ ] Every SQL statement has a short comment above it, in your own words
-- [ ] The top of this README filled in
+- [x] Every SQL statement has a short comment above it, in your own words
+- [x] The top of this README filled in
 - [ ] Your work pushed to GitHub, deployed on Render, and added to your Capstone page
